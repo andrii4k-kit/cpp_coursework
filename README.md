@@ -25,8 +25,8 @@ handle different trouble cases.
 Interactive calculator with stringstream-based input parsing 
 and operator dispatching.
 
-### [Wordle](./wordle-part1/)
-### [Wordle](./wordle-part2/)
+### [Wordle part 1](./wordle-part1/)
+### [Wordle part 2](./wordle-part2/)
 Two-part Wordle game implementation (CLI version).
 
 ## Concepts Demonstrated
