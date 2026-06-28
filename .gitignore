@@ -1,0 +1,13 @@
+# C++ Build-Dateien
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+
+# IDE Ordner
+.vscode/
+.vs/
+cmake-build-*/
+build/
+bin/

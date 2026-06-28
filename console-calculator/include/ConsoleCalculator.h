@@ -1,0 +1,4 @@
+#ifndef CONSOLECALCULATOR_H
+#define CONSOLECALCULATOR_H
+void calculator();
+#endif //CONSOLECALCULATOR_H
